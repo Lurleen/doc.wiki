@@ -1,0 +1,1 @@
+<video src="onboarding_tour.mp4" poster="waitforit.png" width="320" height="200" controls preload></video>
